@@ -23,7 +23,7 @@ History:
 
 Reference:
 
-  [arXiv:2504.XXXXX]
+  [arXiv:2504.17760]
   
 Copyright: \[Copyright]2025
  
